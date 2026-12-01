@@ -112,6 +112,22 @@
 .PawBar .m-title {
   align-self: stretch;
 }
+/* out of room like a real bar: the clock stays centred, so both sides shrink together */
+.PawBar {
+  container-type: inline-size;
+}
+@container (max-width: 82ch) {
+  .PawBar .m-title,
+  .PawBar .m-mpris {
+    display: none;
+  }
+}
+@container (max-width: 52ch) {
+  .PawBar .m-vol,
+  .PawBar .m-light {
+    display: none;
+  }
+}
 
 .PawFeatures {
   display: grid;
@@ -164,12 +180,6 @@
     height: 52px;
     box-shadow: 4px 4px 0 var(--ink);
     font-size: 15px;
-  }
-  .PawBar .m-title,
-  .PawBar .m-mpris,
-  .PawBar .m-vol,
-  .PawBar .m-light {
-    display: none;
   }
   .PawFeatures {
     gap: 22px;

@@ -8,9 +8,7 @@ const svg = readFileSync(here('./pawcat/pawcat.svg'), 'utf8')
 
 // default theme components we replace outright, the rest is restyled in css
 const swaps = {
-  NavBarAppearance: 'NavBarAppearance',
-  NavBarExtra: 'NavBarExtra',
-  NavScreenAppearance: 'NavScreenAppearance',
+  NavAppearance: 'NavAppearance',
   NavBarHamburger: 'Hamburger',
   HomeHero: 'Hero',
   HomeFeatures: 'Features',

@@ -34,6 +34,7 @@
   padding-right: 16px;
 }
 .Layout .VPNavBar .VPNavBarMenuLink {
+  min-height: 0;
   margin: 0 4px;
   padding: 1px 10px;
   line-height: 26px;

@@ -24,7 +24,7 @@
   background: var(--vp-c-brand-1);
   box-shadow: var(--paw-hard-s);
 }
-.Layout .VPSidebar .VPSidebarItem.is-active > .item .text {
+.Layout .VPSidebar .VPSidebarItem.is-active > .item .link > .text.text {
   color: var(--paw-on-brand);
   font-weight: 600;
 }
@@ -124,6 +124,8 @@
 }
 
 .vp-doc table {
+  width: fit-content;
+  max-width: 100%;
   border: 2px solid var(--ink);
   box-shadow: var(--paw-hard);
   background: var(--vp-c-bg);
