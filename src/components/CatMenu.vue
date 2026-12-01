@@ -79,8 +79,8 @@ onUnmounted(() => {
     :aria-expanded="open"
     @click.stop="toggle"
   >
-    <span class="sw" aria-hidden="true"><i v-for="(k, j) in SW" :key="j" :style="{ background: `var(${k})` }" /></span>
     <span v-if="named" class="name">{{ cur }}</span>
+    <span class="sw" aria-hidden="true"><i v-for="(k, j) in SW" :key="j" :style="{ background: `var(${k})` }" /></span>
     <span class="vpi-chevron-down chev" />
   </button>
   <Teleport to="body">

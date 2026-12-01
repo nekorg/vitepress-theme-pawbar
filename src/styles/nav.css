@@ -80,23 +80,6 @@
   background: var(--vp-c-bg);
   box-shadow: var(--paw-hard-s);
 }
-.VPSwitchAppearance.VPSwitchAppearance,
-.CatMenuPop .VPSwitch {
-  border: 2px solid var(--ink);
-  border-radius: 0;
-  height: 24px;
-}
-.VPSwitchAppearance.VPSwitchAppearance .check {
-  top: 1px;
-  left: 1px;
-  border-radius: 0;
-  box-shadow: none;
-  background: var(--vp-c-text-1);
-}
-.VPSwitchAppearance.VPSwitchAppearance .icon {
-  display: none;
-}
-
 .Layout .VPNavBar .VPNavBarHamburger {
   place-items: center;
   width: 38px;

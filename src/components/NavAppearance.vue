@@ -1,18 +1,14 @@
-<!-- replaces vitepress' VPNavAppearance (aliased in config.js): bar switch, '...' menu row and nav screen row, each with the cat picker -->
+<!-- replaces vitepress' VPNavAppearance (aliased in config.js): no light/dark switch, the picked cat sets the mode -->
 <script setup lang="ts">
-import { computed, useId } from 'vue'
-import { useData } from 'vitepress'
+import { computed } from 'vue'
 import { useAppearanceSwitch } from 'vitepress/dist/client/theme-default/composables/nav'
 import { useNavOverflow } from 'vitepress/dist/client/theme-default/composables/nav-overflow'
-import VPSwitchAppearance from 'vitepress/dist/client/theme-default/components/VPSwitchAppearance.vue'
 import CatMenu from './CatMenu.vue'
 
 const props = defineProps<{ row?: boolean; screen?: boolean }>()
-const { theme } = useData()
 const show = useAppearanceSwitch()
 const overflow = props.row ? null : useNavOverflow()
 const collapsed = computed(() => !!overflow && !overflow.state.appearance)
-const label = useId()
 </script>
 
 <template>
@@ -23,19 +19,10 @@ const label = useId()
     :ref="(el) => overflow?.setClusterEl('appearance', el as HTMLElement)"
   >
     <template v-if="row">
-      <div class="row">
-        <p :id="label" class="text">{{ theme.darkModeSwitchLabel || 'Appearance' }}</p>
-        <VPSwitchAppearance :aria-labelledby="label" />
-      </div>
-      <div class="row">
-        <p class="text">Cat</p>
-        <CatMenu named />
-      </div>
+      <p class="text">Cat</p>
+      <CatMenu named />
     </template>
-    <template v-else>
-      <VPSwitchAppearance />
-      <CatMenu />
-    </template>
+    <CatMenu v-else />
   </div>
 </template>
 
@@ -47,10 +34,10 @@ const label = useId()
   .VPNavBarAppearance {
     display: flex;
     align-items: center;
-    gap: 12px;
   }
 }
-.row {
+.menu-appearance,
+.VPNavScreenAppearance {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -62,21 +49,13 @@ const label = useId()
 }
 .menu-appearance {
   min-width: 220px;
-  padding: 0 12px;
-}
-.menu-appearance .row {
-  padding: 4px 0;
+  padding: 4px 12px;
 }
 .VPNavScreenAppearance {
   margin-top: 24px;
+  padding: 12px 14px;
   border: 2px solid var(--ink);
   background: var(--vp-c-bg);
   box-shadow: var(--paw-hard);
-}
-.VPNavScreenAppearance .row {
-  padding: 12px 14px;
-}
-.VPNavScreenAppearance .row + .row {
-  border-top: 2px solid var(--ink);
 }
 </style>
