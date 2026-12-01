@@ -23,7 +23,6 @@ onUnmounted(() => window.removeEventListener('pawcat', sync))
     class="pawcat"
     role="button"
     tabindex="0"
-    :title="name ? `${name} (click for the next cat)` : undefined"
     :aria-label="name ? `theme ${name}, next cat` : 'next cat'"
     @click.prevent.stop="next"
     @keydown.enter.prevent.stop="next"

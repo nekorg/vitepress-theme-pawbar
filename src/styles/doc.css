@@ -185,3 +185,25 @@
 .VPLocalSearchBox .result {
   border-radius: 0;
 }
+.VPLocalSearchBox .shell .search-bar {
+  border: 2px solid var(--ink);
+  box-shadow: var(--paw-hard-s);
+}
+/* the bar already shows focus, the dashed ring around the input on top of it is noise */
+.VPLocalSearchBox .search-input:focus-visible {
+  outline: 0;
+}
+.VPLocalSearchBox .search-input {
+  font: 16px var(--paw-font-pixel);
+}
+.VPLocalSearchBox .search-keyboard-shortcuts {
+  font: 13px var(--paw-font-pixel);
+}
+.VPLocalSearchBox .search-keyboard-shortcuts kbd {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  font-family: var(--vp-font-family-mono);
+}
+.VPLocalSearchBox .result.selected {
+  border: 2px solid var(--ink);
+}
