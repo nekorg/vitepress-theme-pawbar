@@ -1,0 +1,51 @@
+:root {
+  /* nerd font symbols last, so only icon codepoints fall through to it */
+  --vp-font-family-base: 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif, 'Symbols Nerd Font', 'Noto Color Emoji';
+  --vp-font-family-mono: 'Red Hat Mono', ui-monospace, monospace, 'Symbols Nerd Font';
+  --paw-font-display: 'Shantell Sans', cursive;
+  --paw-font-pixel: 'Pixelify Sans', monospace;
+  --ink: var(--vp-c-text-1);
+  --paw-hard: 4px 4px 0 var(--ink);
+  --paw-hard-s: 3px 3px 0 var(--ink);
+  --vp-nav-height: 68px;
+  --vp-button-brand-border: var(--ink);
+  --vp-button-brand-text: var(--paw-on-brand);
+  --vp-button-brand-bg: var(--vp-c-brand-1);
+  --vp-button-brand-hover-border: var(--ink);
+  --vp-button-brand-hover-text: var(--paw-on-brand);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-1);
+  --vp-button-brand-active-border: var(--ink);
+  --vp-button-brand-active-text: var(--paw-on-brand);
+  --vp-button-brand-active-bg: var(--vp-c-brand-1);
+  --vp-button-alt-border: var(--ink);
+  --vp-button-alt-text: var(--vp-c-text-1);
+  --vp-button-alt-bg: var(--vp-c-bg);
+  --vp-button-alt-hover-border: var(--ink);
+  --vp-button-alt-hover-text: var(--vp-c-text-1);
+  --vp-button-alt-hover-bg: var(--vp-c-bg);
+  --vp-button-alt-active-border: var(--ink);
+  --vp-button-alt-active-text: var(--vp-c-text-1);
+  --vp-button-alt-active-bg: var(--vp-c-bg);
+}
+
+body {
+  background-color: var(--vp-c-bg);
+  background-image: conic-gradient(var(--vp-c-bg-alt) 25%, transparent 0 50%, var(--vp-c-bg-alt) 0 75%, transparent 0);
+  background-size: 4px 4px;
+}
+
+.VPButton {
+  border: 2px solid var(--ink) !important;
+  border-radius: 0 !important;
+  box-shadow: var(--paw-hard);
+  font-family: var(--paw-font-pixel);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+.VPButton:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+:focus-visible {
+  outline: 2px dashed var(--vp-c-brand-1);
+  outline-offset: 3px;
+}

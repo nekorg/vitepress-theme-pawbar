@@ -1,0 +1,185 @@
+/* sidebar */
+.Layout .VPSidebar {
+  background: transparent;
+}
+@media (max-width: 959px) {
+  .Layout .VPSidebar {
+    background: var(--vp-c-bg);
+    border-right: 2px solid var(--ink);
+    box-shadow: 5px 0 0 var(--ink);
+  }
+}
+.Layout .VPSidebarItem.level-0 > .item .text {
+  font: 600 15px var(--paw-font-pixel);
+}
+.Layout .VPSidebarItem .item {
+  border: 2px solid transparent;
+}
+.Layout .VPSidebarItem.is-link > .item {
+  padding: 0 10px;
+  margin-left: -12px;
+}
+.Layout .VPSidebarItem.is-active > .item {
+  border-color: var(--ink);
+  background: var(--vp-c-brand-1);
+  box-shadow: var(--paw-hard-s);
+}
+.Layout .VPSidebar .VPSidebarItem.is-active > .item .text {
+  color: var(--paw-on-brand);
+  font-weight: 600;
+}
+.Layout .VPSidebarItem .indicator {
+  display: none;
+}
+
+/* outline */
+.Layout .VPDocAsideOutline .outline-title {
+  font: 600 15px var(--paw-font-pixel);
+}
+.Layout .VPDocAsideOutline .content {
+  border-left: 2px solid var(--vp-c-divider);
+}
+.Layout .VPDocAsideOutline .outline-marker {
+  left: -2px;
+  width: 2px;
+  border-radius: 0;
+  background: var(--ink);
+}
+
+/* content */
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3 {
+  font-family: var(--paw-font-display);
+  letter-spacing: -0.01em;
+}
+.vp-doc h1 {
+  font-weight: 800;
+  font-variation-settings: 'INFM' 30;
+}
+.vp-doc h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 0;
+  font-weight: 700;
+}
+.vp-doc h2::before {
+  content: '';
+  flex: none;
+  width: 0.85em;
+  height: 0.85em;
+  background: var(--vp-c-brand-1);
+  -webkit-mask: var(--paw-print) center / contain no-repeat;
+  mask: var(--paw-print) center / contain no-repeat;
+}
+.vp-doc h2 code {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--vp-c-brand-1);
+}
+.vp-doc h2 .header-anchor {
+  order: 2;
+  position: static;
+  margin: 0;
+}
+:root {
+  --paw-print: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cellipse cx='12' cy='16.5' rx='6' ry='5'/%3E%3Cellipse cx='5' cy='10.5' rx='2.4' ry='3'/%3E%3Cellipse cx='9.2' cy='5.5' rx='2.4' ry='3.2'/%3E%3Cellipse cx='14.8' cy='5.5' rx='2.4' ry='3.2'/%3E%3Cellipse cx='19' cy='10.5' rx='2.4' ry='3'/%3E%3C/svg%3E");
+}
+
+.vp-doc :not(pre) > code {
+  border: 1.5px solid var(--vp-c-divider);
+  border-radius: 0;
+}
+
+.vp-doc div[class*='language-'],
+.vp-doc .vp-code-group {
+  border: 2px solid var(--ink);
+  border-radius: 0 !important;
+  box-shadow: var(--paw-hard);
+  margin: 20px 0;
+}
+.vp-doc .vp-code-group div[class*='language-'] {
+  border: 0;
+  box-shadow: none;
+  margin: 0;
+}
+.vp-doc div[class*='language-'] {
+  background: var(--vp-c-bg-alt);
+}
+.vp-doc div[class*='language-'] > span.lang {
+  font: 13px var(--paw-font-pixel);
+  color: var(--vp-c-text-2);
+}
+.vp-doc .vp-code-group .tabs {
+  border-bottom: 2px solid var(--ink);
+  border-radius: 0;
+  background: var(--vp-c-bg-soft);
+  box-shadow: none;
+}
+.vp-doc .vp-code-group .tabs label {
+  font: 14px var(--paw-font-pixel);
+}
+
+.vp-doc table {
+  border: 2px solid var(--ink);
+  box-shadow: var(--paw-hard);
+  background: var(--vp-c-bg);
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.vp-doc th {
+  border: 0;
+  border-bottom: 2px solid var(--ink);
+  background: var(--vp-c-bg-soft);
+  font: 600 14px var(--paw-font-pixel);
+}
+.vp-doc td {
+  border: 0;
+  border-top: 1px solid var(--vp-c-divider);
+}
+.vp-doc tr:first-child td {
+  border-top: 0;
+}
+.vp-doc tr {
+  background: transparent !important;
+}
+
+.vp-doc .custom-block {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  box-shadow: var(--paw-hard-s);
+}
+.vp-doc .custom-block-title {
+  font-family: var(--paw-font-pixel);
+  font-weight: 600;
+}
+
+/* footer bits */
+.Layout .VPDocFooter .pager-link {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  background: var(--vp-c-bg);
+  box-shadow: var(--paw-hard-s);
+}
+.Layout .VPDocFooter .pager-link .desc,
+.Layout .VPDocFooter .edit-link-button {
+  font-family: var(--paw-font-pixel);
+}
+.Layout .VPFooter {
+  border-top: 2px solid var(--ink);
+  background: var(--vp-c-bg);
+}
+
+/* search */
+.VPLocalSearchBox .shell {
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  box-shadow: var(--paw-hard);
+}
+.VPLocalSearchBox .search-bar,
+.VPLocalSearchBox .result {
+  border-radius: 0;
+}
