@@ -165,6 +165,16 @@
   line-height: 1.7;
   color: var(--vp-c-text-2);
 }
+.PawFeatures .details a {
+  font-weight: 500;
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: 0.125rem;
+  transition: color 0.25s;
+}
+.PawFeatures .details a:hover {
+  color: var(--vp-c-brand-2);
+}
 
 @media (max-width: 767px) {
   .PawHero {
