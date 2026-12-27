@@ -158,6 +158,15 @@
   font-family: var(--paw-font-pixel);
   font-weight: 600;
 }
+.vp-doc .custom-block a,
+.vp-doc .custom-block a:hover {
+  color: var(--vp-c-text-1);
+}
+.vp-doc .custom-block :not(pre) > code,
+.vp-doc .custom-block a:hover > code {
+  color: var(--vp-code-color);
+  background: var(--vp-c-bg);
+}
 
 /* footer bits */
 .Layout .VPDocFooter .pager-link {
